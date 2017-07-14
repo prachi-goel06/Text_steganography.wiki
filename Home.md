@@ -3,16 +3,24 @@ Welcome to the Text_steganography wiki!
 Introduction: 
 This Steganography Program hides a text message inside a UTF-8 text file. It uses program Stegano.py to hide the data in the text file and Extract.py to extract the hidden message from the file.
 The data is hidden in the following way: 
+
 •	Text messages may be composed of letters, numbers, or a few special characters.
+
 •	- These encoded messages will be inserted into a carrier, and may later be retrieved.
+
 •	- The text representation will be 6-bit characters (6-bit chunks), where:
-•	               The letters “A” through “Z” are encoded with values 1 through 26,
-•	               The numbers “0” through “9” are encoded with values 27 through 36,
-•	               “.,-”, space, are encoded with 37, 38..
-•	               And any other characters you wish may occupy the remaining values (up to 2^6-1 = 63)
+
+	               The letters “A” through “Z” are encoded with values 1 through 26,
+	               The numbers “0” through “9” are encoded with values 27 through 36,
+	               “.,-”, space, are encoded with 37, 38..
+	               And any other characters you wish may occupy the remaining values (up to 2^6-1 = 63)
+
 •	- Every N’th bit of the carrier will be replaced with the next, sequential, bit of the text message.
+
 •	- The message length times N must be less than (or equal) the carrier length.
+
 •	- Then,   provide a method where, given the modified carrier and N can extract the text message.
+
 •	
 
 Please note: It only allows Hidden message as <10 alphabets name> ‘Space’ <10 digit Number> ’dot’. 
