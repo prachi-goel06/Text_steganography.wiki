@@ -1,4 +1,5 @@
 Welcome to the Text_steganography wiki!
+
 Introduction: 
 This Steganography Program hides a text message inside a UTF-8 text file. It uses program Stegano.py to hide the data in the text file and Extract.py to extract the hidden message from the file.
 The data is hidden in the following way: 
