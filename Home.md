@@ -50,14 +50,6 @@ d.	Type the name of the program and enter. The program will ask you to enter a n
  
 
 
-Example: 
- 
-
-
-
-
-
-
 e.	After the name is entered it will ask to enter 10 digits “Student Id” 
  
 
