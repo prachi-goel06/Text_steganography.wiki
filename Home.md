@@ -24,7 +24,7 @@ The data is hidden in the following way:
 •	
 
 Please note: It only allows Hidden message as <10 alphabets name> ‘Space’ <10 digit Number> ’dot’. 
-Example: “Hellenkell 1890123555.”
+<code>Example: “Hellenkell 1890123555.”</code>
 Please ensure that the original file has text file format and has UTF-8 encoding.
 
 Stegano.py runs on the command prompt and requires an original text file with encoding “UTF-8”. It requires user to input the hidden message in the above format. Once data is provided, it creates a Stegano.txt (a text file which is replica of original text file but with hidden data) in the same folder. 
